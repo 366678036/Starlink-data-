@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Starlink Data Providers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            text-align: center;
+        }
+        .header {
+            background-color: #0a1f44;
+            color: white;
+            padding: 25px;
+        }
+        .container {
+            padding: 20px;
+        }
+        .package {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #0a1f44;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #06142d;
+        }
+        #paymentBox {
+            display: none;
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .footer {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #0a1f44;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Starlink Data Providers</h1>
+    <p>Fast • Affordable • Reliable Internet Bundles</p>
+</div>
+
+<div class="container">
+
+    <div class="package">
+        <h2>10GB - Ksh 120 (7 Days)</h2>
+        <button onclick="showPayment(120)">Buy Now</button>
+    </div>
+
+    <div class="package">
+        <h2>15GB - Ksh 200 (7 Days)</h2>
+        <button onclick="showPayment(200)">Buy Now</button>
+    </div>
+
+    <div class="package">
+        <h2>30GB - Ksh 350 (14 Days)</h2>
+        <button onclick="showPayment(350)">Buy Now</button>
+    </div>
+
+    <div class="package">
+        <h2>45GB - Ksh 400 (30 Days)</h2>
+        <button onclick="showPayment(400)">Buy Now</button>
+    </div>
+
+    <div class="package">
+        <h2>50GB - Ksh 600 (30 Days)</h2>
+        <button onclick="showPayment(600)">Buy Now</button>
+    </div>
+
+    <div id="paymentBox">
+        <h3>How To Pay via M-Pesa</h3>
+        <p><strong>Step 1:</strong> Go to M-Pesa on your phone</p>
+        <p><strong>Step 2:</strong> Select Lipa na M-Pesa</p>
+        <p><strong>Step 3:</strong> Select Buy Goods & Services</p>
+        <p><strong>Step 4:</strong> Enter Till Number:</p>
+        <h2>4110214</h2>
+        <p><strong>Step 5:</strong> Enter Amount: <span id="amount"></span></p>
+        <p><strong>Step 6:</strong> Enter your M-Pesa PIN and confirm</p>
+
+        <hr>
+
+        <h4>Enter Phone Number To Activate Bundle</h4>
+        <input type="text" placeholder="e.g 07XXXXXXXX">
+        <button>Submit After Payment</button>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2026 Starlink Data Providers | Secure & Trusted Service
+</div>
+
+<script>
+function showPayment(price) {
+    document.getElementById("paymentBox").style.display = "block";
+    document.getElementById("amount").innerText = "Ksh " + price;
+    window.scrollTo(0, document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
